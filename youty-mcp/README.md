@@ -1,7 +1,7 @@
 # youty-mcp
 
 Local MCP server that lets AI assistants use the videos you saved with
-[Youty](https://youtyapp.vercel.app): Claude Desktop, Claude Code, Cursor,
+[Youty](https://youty.benteisheuer.com): Claude Desktop, Claude Code, Cursor,
 VS Code, Codex, Gemini CLI, Windsurf, Cline, and any other MCP client.
 
 ## What your AI can do

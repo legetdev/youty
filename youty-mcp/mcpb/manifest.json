@@ -4,12 +4,12 @@
   "display_name": "Youty",
   "version": "2.0.0",
   "description": "Ask Claude about the YouTube, Instagram, and TikTok videos you saved with Youty.",
-  "long_description": "Youty saves videos to a folder on your Mac as transcripts and frames. This extension lets Claude search them on-device — what was said, what was shown on screen, and what was visible — read transcripts page by page, look at frames, and save new links through the Youty app. Every answer links to the exact moment. Requires the Youty Mac app (youtyapp.vercel.app).",
+  "long_description": "Youty saves videos to a folder on your Mac as transcripts and frames. This extension lets Claude search them on-device — what was said, what was shown on screen, and what was visible — read transcripts page by page, look at frames, and save new links through the Youty app. Every answer links to the exact moment. Requires the Youty Mac app (youty.benteisheuer.com).",
   "author": {
     "name": "Bent Eisheuer",
     "url": "https://github.com/legetdev"
   },
-  "homepage": "https://youtyapp.vercel.app",
+  "homepage": "https://youty.benteisheuer.com",
   "repository": {
     "type": "git",
     "url": "https://github.com/legetdev/youty"

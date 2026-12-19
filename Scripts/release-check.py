@@ -14,7 +14,7 @@ import xml.etree.ElementTree as ET
 
 SPARKLE = '{http://www.andymatuschak.org/xml-namespaces/sparkle}'
 REPO = 'legetdev/youty'
-SITE = 'https://youtyapp.vercel.app'
+SITE = 'https://youty.benteisheuer.com'
 FAILED = {'FAILURE', 'ERROR', 'CANCELLED', 'TIMED_OUT', 'ACTION_REQUIRED', 'STARTUP_FAILURE'}
 
 
