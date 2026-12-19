@@ -81,7 +81,7 @@ and similar LGPL-FFmpeg-linking apps.
 - **Component:** Auto-update framework. Bundled inside the Mac app at
   `Youty.app/Contents/Frameworks/Sparkle.framework`, fetched by Swift
   Package Manager from the upstream GitHub repo at build time. Used to
-  check `https://youtyapp.vercel.app/appcast.xml` for new releases and
+  check `https://youty.benteisheuer.com/appcast.xml` for new releases and
   download + EdDSA-verify signed DMGs.
 - **Version:** Pinned at [2.10.0](https://github.com/sparkle-project/Sparkle/releases/tag/2.10.0) in
   [`Package.resolved`](youty.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved).

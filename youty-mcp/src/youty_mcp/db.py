@@ -38,7 +38,7 @@ PREPARING = (
     "it isn't running, then try again in a minute."
 )
 NOT_FOUND = (
-    "No Youty library was found on this Mac. Install Youty (youtyapp.vercel.app), "
+    "No Youty library was found on this Mac. Install Youty (youty.benteisheuer.com), "
     "pick a vault folder, and save a video; it becomes searchable here right away."
 )
 

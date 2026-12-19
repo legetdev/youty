@@ -4,7 +4,7 @@
 
     Every shipped copy of Youty fetches this (every 24 h plus on-demand) from
     the URL in the app's Info.plist SUFeedURL key:
-        https://youtyapp.vercel.app/appcast.xml
+        https://youty.benteisheuer.com/appcast.xml
     It is served from the separate youty-web repo — keep this file and
     youty-web/public/appcast.xml in sync (copy this one over on each release).
 
@@ -16,13 +16,13 @@
     4. Add that <item> below (newest first), fill in the release notes.
     5. Upload the DMG to the GitHub Release tagged v<version>.
     6. Copy this file to youty-web/public/appcast.xml, push, let Vercel redeploy,
-       then verify at https://youtyapp.vercel.app/appcast.xml.
+       then verify at https://youty.benteisheuer.com/appcast.xml.
 -->
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
                   xmlns:dc="http://purl.org/dc/elements/1.1/">
     <channel>
         <title>Youty Updates</title>
-        <link>https://youtyapp.vercel.app/appcast.xml</link>
+        <link>https://youty.benteisheuer.com/appcast.xml</link>
         <description>Auto-update feed for Youty — macOS YouTube/Instagram/TikTok to-vault tool.</description>
         <language>en</language>
         <item>

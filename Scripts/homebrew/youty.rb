@@ -115,7 +115,7 @@ class Youty < Formula
   def caveats
     <<~CAVEATS
       youty (CLI) is now installed. The Mac app is a separate download:
-        https://youtyapp.vercel.app
+        https://youty.benteisheuer.com
 
       Connect your AI assistant (Claude Code, Codex, Cursor, …) to your
       saved videos with one command — it wires every client it finds:
